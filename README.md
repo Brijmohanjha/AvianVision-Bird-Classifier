@@ -24,3 +24,7 @@ An end-to-end deep learning system for fine-grained bird species classification 
    python train.py
 3. Launch the interactive web UI:
    python app.py
+   ## Model Evaluation & Diagnostics
+![Class Distribution](class_distribution.png)
+![Training Curves](training_curves.png)
+![Confusion Matrix](confusion_matrix.png)
